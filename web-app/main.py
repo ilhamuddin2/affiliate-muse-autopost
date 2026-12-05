@@ -50,3 +50,9 @@ def review_action(
       </body>
     </html>
     """
+
+
+# --- ENDPOINT BARU UNTUK MEMBACA DAFTAR KEPUTUSAN ---
+@app.get("/reviews")
+def list_reviews():
+    return _load_logs()
