@@ -1,0 +1,14 @@
+[
+  {
+    "job_id": "aff-test-001",
+    "status": "dispatched_local",
+    "approved_at": "2026-12-05T14:59:11.460341+00:00",
+    "dispatched_at": "2026-12-05T15:03:32.060653+00:00"
+  },
+  {
+    "job_id": "aff-20261205-152051",
+    "status": "dispatched_local",
+    "approved_at": "2026-12-05T15:32:31.866219+00:00",
+    "dispatched_at": "2026-12-05T15:32:34.451017+00:00"
+  }
+]
